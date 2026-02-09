@@ -1,0 +1,18 @@
+{
+  "name": "namastereact",
+  "version": "1.0.0",
+  "description": "This is namaste React by Akshay Saini",
+  "main": "jest",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "clear"
+  },
+  "keywords": [
+    "clear"
+  ],
+  "author": "namaste react",
+  "license": "ISC"
+}
